@@ -33,7 +33,7 @@ const aboutme = () => {
           these biases and challenge the power differentials in these digital
           GLAM collections.
         </p>
-        <p>
+        {/* <p>
           Currently, I am working as a PhD student in&nbsp;
           <a href="https://liu.se/en/organisation/liu/itn/mit">
             Media and Information Technology division of Linköping University
@@ -43,7 +43,7 @@ const aboutme = () => {
           visualisation. Moreover, I am also working on exploring the notion of
           hidden labour in context of open source software and its visualisation
           in an exhibition space.
-        </p>
+        </p> */}
         <p>
           In the past I have worked at&nbsp;
           <a href="https://uclab.fh-potsdam.de/">
@@ -57,6 +57,24 @@ const aboutme = () => {
           data visualisaiton module of Kollisionen along with assisting with
           initial data sorting and massaging of the digital GLAM collection upon
           which the multimodal platform was built.
+        </p>
+        <p>
+          I have also worked with Natural History Museum Berlin on the project
+          'Virtual access to fossil and archival material from the German
+          Tendaguru Expedition (1909-1913)'. With this project, I drafted a
+          metadata schema and an ontological framework for a data-driven
+          platform that highlighted the colonial biases and gaps in the German
+          Tendaguru Dinosaur collection. Along woth technical aspects of data
+          development, I also conducted workshops and interviews with Tanzanian
+          scholars, palaeontologists, and other source members of source
+          communities.
+        </p>
+        <p>
+          I also had the privilege of being awarded The MuseumLab fellowship
+          2026. With the theme of 'Colonialism and Resistance', the fellowship
+          gave me the opportunity to explore the theme through residency at
+          World Culture Museum Gothenburg, and exchnage sessions at various
+          museums in Addis Ababa.{" "}
         </p>
         <p>
           If you want to get in touch with me to know more about my research
