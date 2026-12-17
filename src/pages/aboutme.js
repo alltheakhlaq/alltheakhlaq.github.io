@@ -59,15 +59,18 @@ const aboutme = () => {
           which the multimodal platform was built.
         </p>
         <p>
-          I have also worked with Natural History Museum Berlin on the project
-          'Virtual access to fossil and archival material from the German
-          Tendaguru Expedition (1909-1913)'. With this project, I drafted a
-          metadata schema and an ontological framework for a data-driven
-          platform that highlighted the colonial biases and gaps in the German
-          Tendaguru Dinosaur collection. Along woth technical aspects of data
-          development, I also conducted workshops and interviews with Tanzanian
-          scholars, palaeontologists, and other source members of source
-          communities.
+          I have also worked with Natural History Museum Berlin on the
+          project&nbsp;{" "}
+          <a href="https://www.museumfuernaturkunde.berlin/en/research/projects/research-and-responsibility/">
+            'Virtual access to fossil and archival material from the German
+            Tendaguru Expedition (1909-1913)'
+          </a>{" "}
+          . With this project, I drafted a metadata schema and an ontological
+          framework for a data-driven platform that highlighted the colonial
+          biases and gaps in the German Tendaguru Dinosaur collection. Along
+          woth technical aspects of data development, I also conducted workshops
+          and interviews with Tanzanian scholars, palaeontologists, and other
+          source members of source communities.
         </p>
         <p>
           I also had the privilege of being awarded The MuseumLab fellowship
@@ -75,12 +78,6 @@ const aboutme = () => {
           gave me the opportunity to explore the theme through residency at
           World Culture Museum Gothenburg, and exchnage sessions at various
           museums in Addis Ababa.{" "}
-        </p>
-        <p>
-          If you want to get in touch with me to know more about my research
-          please send me an email at saara.akhlaq@gmail.com or send me a dm on
-          Twitter&nbsp;
-          <a href="https://twitter.com/alltheakhlaq">@alltheakhlaq</a>.
         </p>
       </ABOUT>
     </Layout>
